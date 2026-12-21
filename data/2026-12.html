@@ -337,8 +337,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 			strUrl = "/bizwiz/board/board_write.asp?dbname=" + strCate3 + "&target=G&gc=" + strCate2;
 		}
 
-		//console.log("http://gw.meditong.com/bizwiz/schedule/rnw_workSchedule_my_pdfNew.asp?EmpSeqno=448197&OfficeCode=102422&nDate=2026-12&group_no=5119 / 102422_myworkschedule_20261221904 / /MWorks/102422");
-		CallPDFIA("http://gw.meditong.com/bizwiz/schedule/rnw_workSchedule_my_pdfNew.asp?EmpSeqno=448197&OfficeCode=102422&nDate=2026-12&group_no=5119", "102422_myworkschedule_20261221904", "/MWorks/102422",strUrl);
+		//console.log("http://gw.meditong.com/bizwiz/schedule/rnw_workSchedule_my_pdfNew.asp?EmpSeqno=448197&OfficeCode=102422&nDate=2026-12&group_no=5119 / 102422_myworkschedule_20261221131839 / /MWorks/102422");
+		CallPDFIA("http://gw.meditong.com/bizwiz/schedule/rnw_workSchedule_my_pdfNew.asp?EmpSeqno=448197&OfficeCode=102422&nDate=2026-12&group_no=5119", "102422_myworkschedule_20261221131839", "/MWorks/102422",strUrl);
 	}
 
 	function CallPDFIA(RequestURL, RequestFileName, RequestFolderName, strUrl) {
@@ -1132,6 +1132,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 				<a href="javascript:mf_PushGo();">
 					<img src="/bizwiz/images/menu_icon/header-icon-01.png" title="알림통" alt="알림통">
 					
+					<span class="alram-badge">2</span>
+					
 				</a>
 				<!-- <a href="javascript:mf_asGo();">
 					<img src="/bizwiz/images/menu_icon/header-icon-02.png" title="고객센터" alt="고객센터">
@@ -1488,7 +1490,7 @@ $(document).ready(function(){
 					근무표 > 내근무표 > 
 					<span class="now">
 						 &nbsp;   중환자실
-								(확정근무표 2026-12-18 오전 10:38:54)
+								(확정근무표 2026-12-21 오전 10:38:58)
 							
 					</span>
 				</p>
@@ -1919,6 +1921,82 @@ $(document).ready(function(){
 											
 											
 											<td class="text-center bold"></td><!-- 직책 -->
+											<td class="text-center bold">임하진</td> <!-- 근무자 -->
+
+											
+												<td class="text-center">
+												<i class="fa fa-check-square-o"></i><!-- 일정제출 완료 -->
+												</td>
+											
+																	<td colspan="20">입사전  </td>
+																	
+															<td class="color_ bg-font-" ></td>
+															
+															<td class="color_ bg-font-" ></td>
+															
+															<td class="color_ bg-font-" ></td>
+															
+															<td class="color_ bg-font-" ></td>
+															
+															<td class="color_ bg-font-" ></td>
+															
+															<td class="color_ bg-font-" ></td>
+															
+															<td class="color_ bg-font-" ></td>
+															
+															<td class="color_ bg-font-" ></td>
+															
+															<td class="color_ bg-font-" ></td>
+															
+															<td class="color_ bg-font-" ></td>
+															
+															<td class="color_ bg-font-" ></td>
+															
+
+											<td id="totwork_0"></td>
+											
+													<td>0</td>
+													
+													<td>0</td>
+													
+													<td>0</td>
+													
+													<td>0</td>
+													
+													<td>0</td>
+													
+													<td>0</td>
+													
+													<td>0</td>
+													
+													<td>0</td>
+													
+													<td>0</td>
+													
+													<td>0</td>
+													
+													<td>0</td>
+													
+													<td>0</td>
+													
+													<td>0</td>
+													
+													<td>0</td>
+													
+									
+											<script type="text/javascript">
+												var ncnt="0";
+												var tot="0";									
+												$("#totwork_"+ncnt).html(tot);
+											</script>
+										</tr>
+										
+
+										<!-- 근무표 시작 위치 -->
+										<tr class="text-center">
+											
+											
+											<td class="text-center bold"></td><!-- 직책 -->
 											<td class="text-center bold">김정화</td> <!-- 근무자 -->
 
 											
@@ -1989,7 +2067,7 @@ $(document).ready(function(){
 															<td class="color_white bg-font-white" style="font-size: 7pt;" >D1</td>
 															
 
-											<td id="totwork_0"></td>
+											<td id="totwork_1"></td>
 											
 													<td>0</td>
 													
@@ -2021,7 +2099,7 @@ $(document).ready(function(){
 													
 									
 											<script type="text/javascript">
-												var ncnt="0";
+												var ncnt="1";
 												var tot="21";									
 												$("#totwork_"+ncnt).html(tot);
 											</script>
@@ -2058,7 +2136,7 @@ $(document).ready(function(){
 															
 															<td class="color_white bg-font-white" style="font-size: 7pt;" >D1</td>
 															
-															<td class="color_red-pink bg-font-red-pink" style="font-size: 7pt;" >연차</td>
+															<td class="color_red-pink bg-font-red-pink" style="font-size: 7pt;" >OFF</td>
 															
 															<td class="color_red-pink bg-font-red-pink" style="font-size: 7pt;" >OFF</td>
 															
@@ -2103,7 +2181,7 @@ $(document).ready(function(){
 															<td class="color_white bg-font-white" style="font-size: 7pt;" >D1</td>
 															
 
-											<td id="totwork_1"></td>
+											<td id="totwork_2"></td>
 											
 													<td>0</td>
 													
@@ -2111,7 +2189,7 @@ $(document).ready(function(){
 													
 													<td>0</td>
 													
-													<td>3</td>
+													<td>2</td>
 													
 													<td>0</td>
 													
@@ -2131,11 +2209,11 @@ $(document).ready(function(){
 													
 													<td>2</td>
 													
-													<td>8</td>
+													<td>9</td>
 													
 									
 											<script type="text/javascript">
-												var ncnt="1";
+												var ncnt="2";
 												var tot="20";									
 												$("#totwork_"+ncnt).html(tot);
 											</script>
@@ -2217,7 +2295,7 @@ $(document).ready(function(){
 															<td class="color_red-pink bg-font-red-pink" style="font-size: 7pt;" >OFF</td>
 															
 
-											<td id="totwork_2"></td>
+											<td id="totwork_3"></td>
 											
 													<td>0</td>
 													
@@ -2249,7 +2327,7 @@ $(document).ready(function(){
 													
 									
 											<script type="text/javascript">
-												var ncnt="2";
+												var ncnt="3";
 												var tot="19";									
 												$("#totwork_"+ncnt).html(tot);
 											</script>
@@ -2314,7 +2392,7 @@ $(document).ready(function(){
 															
 															<td class="color_red-pink bg-font-red-pink" style="font-size: 7pt;" >OFF</td>
 															
-															<td class="color_red-pink bg-font-red-pink" style="font-size: 7pt;" >OFF</td>
+															<td class="color_red-pink bg-font-red-pink" style="font-size: 7pt;" >연차</td>
 															
 															<td class="color_red-pink bg-font-red-pink" style="font-size: 7pt;" >연차</td>
 															
@@ -2331,7 +2409,7 @@ $(document).ready(function(){
 															<td class="color_red-pink bg-font-red-pink" style="font-size: 7pt;" >연차</td>
 															
 
-											<td id="totwork_3"></td>
+											<td id="totwork_4"></td>
 											
 													<td>0</td>
 													
@@ -2339,7 +2417,7 @@ $(document).ready(function(){
 													
 													<td>0</td>
 													
-													<td>5</td>
+													<td>6</td>
 													
 													<td>0</td>
 													
@@ -2359,11 +2437,11 @@ $(document).ready(function(){
 													
 													<td>1</td>
 													
-													<td>10</td>
+													<td>9</td>
 													
 									
 											<script type="text/javascript">
-												var ncnt="3";
+												var ncnt="4";
 												var tot="15";									
 												$("#totwork_"+ncnt).html(tot);
 											</script>
@@ -2445,7 +2523,7 @@ $(document).ready(function(){
 															<td class="color_red-pink bg-font-red-pink" style="font-size: 7pt;" >OFF</td>
 															
 
-											<td id="totwork_4"></td>
+											<td id="totwork_5"></td>
 											
 													<td>0</td>
 													
@@ -2477,7 +2555,7 @@ $(document).ready(function(){
 													
 									
 											<script type="text/javascript">
-												var ncnt="4";
+												var ncnt="5";
 												var tot="19";									
 												$("#totwork_"+ncnt).html(tot);
 											</script>
@@ -2559,7 +2637,7 @@ $(document).ready(function(){
 															<td class="color_white bg-font-white" style="font-size: 7pt;" >E1</td>
 															
 
-											<td id="totwork_5"></td>
+											<td id="totwork_6"></td>
 											
 													<td>0</td>
 													
@@ -2591,7 +2669,7 @@ $(document).ready(function(){
 													
 									
 											<script type="text/javascript">
-												var ncnt="5";
+												var ncnt="6";
 												var tot="20";									
 												$("#totwork_"+ncnt).html(tot);
 											</script>
@@ -2673,7 +2751,7 @@ $(document).ready(function(){
 															<td class="color_white bg-font-white" style="font-size: 7pt;" >D1</td>
 															
 
-											<td id="totwork_6"></td>
+											<td id="totwork_7"></td>
 											
 													<td>0</td>
 													
@@ -2705,7 +2783,7 @@ $(document).ready(function(){
 													
 									
 											<script type="text/javascript">
-												var ncnt="6";
+												var ncnt="7";
 												var tot="21";									
 												$("#totwork_"+ncnt).html(tot);
 											</script>
@@ -2787,7 +2865,7 @@ $(document).ready(function(){
 															<td class="color_red-pink bg-font-red-pink" style="font-size: 7pt;" >연차</td>
 															
 
-											<td id="totwork_7"></td>
+											<td id="totwork_8"></td>
 											
 													<td>0</td>
 													
@@ -2819,7 +2897,7 @@ $(document).ready(function(){
 													
 									
 											<script type="text/javascript">
-												var ncnt="7";
+												var ncnt="8";
 												var tot="16";									
 												$("#totwork_"+ncnt).html(tot);
 											</script>
@@ -2901,7 +2979,7 @@ $(document).ready(function(){
 															<td class="color_white bg-font-white" style="font-size: 7pt;" >D1</td>
 															
 
-											<td id="totwork_8"></td>
+											<td id="totwork_9"></td>
 											
 													<td>0</td>
 													
@@ -2933,7 +3011,7 @@ $(document).ready(function(){
 													
 									
 											<script type="text/javascript">
-												var ncnt="8";
+												var ncnt="9";
 												var tot="21";									
 												$("#totwork_"+ncnt).html(tot);
 											</script>
@@ -3015,7 +3093,7 @@ $(document).ready(function(){
 															<td class="color_white bg-font-white" style="font-size: 7pt;" >N1</td>
 															
 
-											<td id="totwork_9"></td>
+											<td id="totwork_10"></td>
 											
 													<td>0</td>
 													
@@ -3047,7 +3125,7 @@ $(document).ready(function(){
 													
 									
 											<script type="text/javascript">
-												var ncnt="9";
+												var ncnt="10";
 												var tot="20";									
 												$("#totwork_"+ncnt).html(tot);
 											</script>
@@ -3129,7 +3207,7 @@ $(document).ready(function(){
 															<td class="color_white bg-font-white" style="font-size: 7pt;" >E1</td>
 															
 
-											<td id="totwork_10"></td>
+											<td id="totwork_11"></td>
 											
 													<td>0</td>
 													
@@ -3161,7 +3239,7 @@ $(document).ready(function(){
 													
 									
 											<script type="text/javascript">
-												var ncnt="10";
+												var ncnt="11";
 												var tot="20";									
 												$("#totwork_"+ncnt).html(tot);
 											</script>
@@ -3243,7 +3321,7 @@ $(document).ready(function(){
 															<td class="color_white bg-font-white" style="font-size: 7pt;" >D1</td>
 															
 
-											<td id="totwork_11"></td>
+											<td id="totwork_12"></td>
 											
 													<td>0</td>
 													
@@ -3275,7 +3353,7 @@ $(document).ready(function(){
 													
 									
 											<script type="text/javascript">
-												var ncnt="11";
+												var ncnt="12";
 												var tot="21";									
 												$("#totwork_"+ncnt).html(tot);
 											</script>
@@ -3357,7 +3435,7 @@ $(document).ready(function(){
 															<td class="color_white bg-font-white" style="font-size: 7pt;" >E1</td>
 															
 
-											<td id="totwork_12"></td>
+											<td id="totwork_13"></td>
 											
 													<td>0</td>
 													
@@ -3389,7 +3467,7 @@ $(document).ready(function(){
 													
 									
 											<script type="text/javascript">
-												var ncnt="12";
+												var ncnt="13";
 												var tot="20";									
 												$("#totwork_"+ncnt).html(tot);
 											</script>
@@ -3471,7 +3549,7 @@ $(document).ready(function(){
 															<td class="color_white bg-font-white" style="font-size: 7pt;" >E1</td>
 															
 
-											<td id="totwork_13"></td>
+											<td id="totwork_14"></td>
 											
 													<td>0</td>
 													
@@ -3503,7 +3581,7 @@ $(document).ready(function(){
 													
 									
 											<script type="text/javascript">
-												var ncnt="13";
+												var ncnt="14";
 												var tot="21";									
 												$("#totwork_"+ncnt).html(tot);
 											</script>
@@ -3585,7 +3663,7 @@ $(document).ready(function(){
 															<td class="color_red-pink bg-font-red-pink" style="font-size: 7pt;" >OFF</td>
 															
 
-											<td id="totwork_14"></td>
+											<td id="totwork_15"></td>
 											
 													<td>0</td>
 													
@@ -3617,7 +3695,7 @@ $(document).ready(function(){
 													
 									
 											<script type="text/javascript">
-												var ncnt="14";
+												var ncnt="15";
 												var tot="20";									
 												$("#totwork_"+ncnt).html(tot);
 											</script>
@@ -3699,7 +3777,7 @@ $(document).ready(function(){
 															<td class="color_white bg-font-white" style="font-size: 7pt;" >E1</td>
 															
 
-											<td id="totwork_15"></td>
+											<td id="totwork_16"></td>
 											
 													<td>0</td>
 													
@@ -3731,7 +3809,7 @@ $(document).ready(function(){
 													
 									
 											<script type="text/javascript">
-												var ncnt="15";
+												var ncnt="16";
 												var tot="20";									
 												$("#totwork_"+ncnt).html(tot);
 											</script>
@@ -3813,7 +3891,7 @@ $(document).ready(function(){
 															<td class="color_white bg-font-white" style="font-size: 7pt;" >D1</td>
 															
 
-											<td id="totwork_16"></td>
+											<td id="totwork_17"></td>
 											
 													<td>0</td>
 													
@@ -3845,7 +3923,7 @@ $(document).ready(function(){
 													
 									
 											<script type="text/javascript">
-												var ncnt="16";
+												var ncnt="17";
 												var tot="21";									
 												$("#totwork_"+ncnt).html(tot);
 											</script>
@@ -3927,7 +4005,7 @@ $(document).ready(function(){
 															<td class="color_white bg-font-white" style="font-size: 7pt;" >N1</td>
 															
 
-											<td id="totwork_17"></td>
+											<td id="totwork_18"></td>
 											
 													<td>0</td>
 													
@@ -3959,7 +4037,7 @@ $(document).ready(function(){
 													
 									
 											<script type="text/javascript">
-												var ncnt="17";
+												var ncnt="18";
 												var tot="21";									
 												$("#totwork_"+ncnt).html(tot);
 											</script>
@@ -4041,7 +4119,7 @@ $(document).ready(function(){
 															<td class="color_red-pink bg-font-red-pink" style="font-size: 7pt;" >OFF</td>
 															
 
-											<td id="totwork_18"></td>
+											<td id="totwork_19"></td>
 											
 													<td>0</td>
 													
@@ -4073,7 +4151,7 @@ $(document).ready(function(){
 													
 									
 											<script type="text/javascript">
-												var ncnt="18";
+												var ncnt="19";
 												var tot="20";									
 												$("#totwork_"+ncnt).html(tot);
 											</script>
@@ -4155,7 +4233,7 @@ $(document).ready(function(){
 															<td class="color_white bg-font-white" style="font-size: 7pt;" >N1</td>
 															
 
-											<td id="totwork_19"></td>
+											<td id="totwork_20"></td>
 											
 													<td>2</td>
 													
@@ -4187,7 +4265,7 @@ $(document).ready(function(){
 													
 									
 											<script type="text/javascript">
-												var ncnt="19";
+												var ncnt="20";
 												var tot="19";									
 												$("#totwork_"+ncnt).html(tot);
 											</script>
@@ -4269,7 +4347,7 @@ $(document).ready(function(){
 															<td class="color_white bg-font-white" style="font-size: 7pt;" >E1</td>
 															
 
-											<td id="totwork_20"></td>
+											<td id="totwork_21"></td>
 											
 													<td>2</td>
 													
@@ -4301,7 +4379,7 @@ $(document).ready(function(){
 													
 									
 											<script type="text/javascript">
-												var ncnt="20";
+												var ncnt="21";
 												var tot="19";									
 												$("#totwork_"+ncnt).html(tot);
 											</script>
@@ -4383,7 +4461,7 @@ $(document).ready(function(){
 															<td class="color_white bg-font-white" >D</td>
 															
 
-											<td id="totwork_21"></td>
+											<td id="totwork_22"></td>
 											
 													<td>0</td>
 													
@@ -4415,7 +4493,7 @@ $(document).ready(function(){
 													
 									
 											<script type="text/javascript">
-												var ncnt="21";
+												var ncnt="22";
 												var tot="22";									
 												$("#totwork_"+ncnt).html(tot);
 											</script>
@@ -4428,120 +4506,6 @@ $(document).ready(function(){
 											
 											<td class="text-center bold"></td><!-- 직책 -->
 											<td class="text-center bold">김승미</td> <!-- 근무자 -->
-
-											
-												<td class="text-center">
-												<i class="fa fa-check-square-o"></i><!-- 일정제출 완료 -->
-												</td>
-											
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-
-											<td id="totwork_22"></td>
-											
-													<td>0</td>
-													
-													<td>0</td>
-													
-													<td>0</td>
-													
-													<td>0</td>
-													
-													<td>0</td>
-													
-													<td>0</td>
-													
-													<td>31</td>
-													
-													<td>0</td>
-													
-													<td>0</td>
-													
-													<td>0</td>
-													
-													<td>0</td>
-													
-													<td>0</td>
-													
-													<td>0</td>
-													
-													<td>0</td>
-													
-									
-											<script type="text/javascript">
-												var ncnt="22";
-												var tot="0";									
-												$("#totwork_"+ncnt).html(tot);
-											</script>
-										</tr>
-										
-
-										<!-- 근무표 시작 위치 -->
-										<tr class="text-center">
-											
-											
-											<td class="text-center bold"></td><!-- 직책 -->
-											<td class="text-center bold">이수하</td> <!-- 근무자 -->
 
 											
 												<td class="text-center">
@@ -4655,6 +4619,120 @@ $(document).ready(function(){
 											
 											
 											<td class="text-center bold"></td><!-- 직책 -->
+											<td class="text-center bold">이수하</td> <!-- 근무자 -->
+
+											
+												<td class="text-center">
+												<i class="fa fa-check-square-o"></i><!-- 일정제출 완료 -->
+												</td>
+											
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+
+											<td id="totwork_24"></td>
+											
+													<td>0</td>
+													
+													<td>0</td>
+													
+													<td>0</td>
+													
+													<td>0</td>
+													
+													<td>0</td>
+													
+													<td>0</td>
+													
+													<td>31</td>
+													
+													<td>0</td>
+													
+													<td>0</td>
+													
+													<td>0</td>
+													
+													<td>0</td>
+													
+													<td>0</td>
+													
+													<td>0</td>
+													
+													<td>0</td>
+													
+									
+											<script type="text/javascript">
+												var ncnt="24";
+												var tot="0";									
+												$("#totwork_"+ncnt).html(tot);
+											</script>
+										</tr>
+										
+
+										<!-- 근무표 시작 위치 -->
+										<tr class="text-center">
+											
+											
+											<td class="text-center bold"></td><!-- 직책 -->
 											<td class="text-center bold">이수희</td> <!-- 근무자 -->
 
 											
@@ -4725,7 +4803,7 @@ $(document).ready(function(){
 															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
 															
 
-											<td id="totwork_24"></td>
+											<td id="totwork_25"></td>
 											
 													<td>0</td>
 													
@@ -4757,120 +4835,6 @@ $(document).ready(function(){
 													
 									
 											<script type="text/javascript">
-												var ncnt="24";
-												var tot="0";									
-												$("#totwork_"+ncnt).html(tot);
-											</script>
-										</tr>
-										
-
-										<!-- 근무표 시작 위치 -->
-										<tr class="text-center">
-											
-											
-											<td class="text-center bold"></td><!-- 직책 -->
-											<td class="text-center bold">김유나</td> <!-- 근무자 -->
-
-											
-												<td class="text-center">
-												<i class="fa fa-check-square-o"></i><!-- 일정제출 완료 -->
-												</td>
-											
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
-															
-
-											<td id="totwork_25"></td>
-											
-													<td>0</td>
-													
-													<td>0</td>
-													
-													<td>0</td>
-													
-													<td>0</td>
-													
-													<td>0</td>
-													
-													<td>0</td>
-													
-													<td>31</td>
-													
-													<td>0</td>
-													
-													<td>0</td>
-													
-													<td>0</td>
-													
-													<td>0</td>
-													
-													<td>0</td>
-													
-													<td>0</td>
-													
-													<td>0</td>
-													
-									
-											<script type="text/javascript">
 												var ncnt="25";
 												var tot="0";									
 												$("#totwork_"+ncnt).html(tot);
@@ -4883,7 +4847,7 @@ $(document).ready(function(){
 											
 											
 											<td class="text-center bold"></td><!-- 직책 -->
-											<td class="text-center bold">주선진</td> <!-- 근무자 -->
+											<td class="text-center bold">김유나</td> <!-- 근무자 -->
 
 											
 												<td class="text-center">
@@ -4997,7 +4961,7 @@ $(document).ready(function(){
 											
 											
 											<td class="text-center bold"></td><!-- 직책 -->
-											<td class="text-center bold">차은진</td> <!-- 근무자 -->
+											<td class="text-center bold">주선진</td> <!-- 근무자 -->
 
 											
 												<td class="text-center">
@@ -5100,6 +5064,120 @@ $(document).ready(function(){
 									
 											<script type="text/javascript">
 												var ncnt="27";
+												var tot="0";									
+												$("#totwork_"+ncnt).html(tot);
+											</script>
+										</tr>
+										
+
+										<!-- 근무표 시작 위치 -->
+										<tr class="text-center">
+											
+											
+											<td class="text-center bold"></td><!-- 직책 -->
+											<td class="text-center bold">차은진</td> <!-- 근무자 -->
+
+											
+												<td class="text-center">
+												<i class="fa fa-check-square-o"></i><!-- 일정제출 완료 -->
+												</td>
+											
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+															<td class="color_yellow bg-font-yellow" style="font-size: 7pt;" >육아<br>휴직</td>
+															
+
+											<td id="totwork_28"></td>
+											
+													<td>0</td>
+													
+													<td>0</td>
+													
+													<td>0</td>
+													
+													<td>0</td>
+													
+													<td>0</td>
+													
+													<td>0</td>
+													
+													<td>31</td>
+													
+													<td>0</td>
+													
+													<td>0</td>
+													
+													<td>0</td>
+													
+													<td>0</td>
+													
+													<td>0</td>
+													
+													<td>0</td>
+													
+													<td>0</td>
+													
+									
+											<script type="text/javascript">
+												var ncnt="28";
 												var tot="0";									
 												$("#totwork_"+ncnt).html(tot);
 											</script>
